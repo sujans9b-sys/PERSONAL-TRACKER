@@ -1,0 +1,6 @@
+{
+  "name": "ClearLedger — Personal Expense & Budget Tracker",
+  "description": "Log daily income and expenses, set monthly category budgets, visualize spending patterns, and export filtered transactions to CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
